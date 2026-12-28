@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #eef1f4;
+  --paper: #f6f4ef;
+  --paper-strong: #ebe6dc;
+  --ink: #1b2833;
+  --ink-strong: #101820;
+  --ink-soft: #5b6770;
+  --line: #d9dee3;
+  --line-strong: #c3ccd3;
+  --accent: #1f4f4a;
+  --accent-strong: #173b38;
+  --accent-soft: #e5f0ee;
+  --ok: #1f6b45;
+  --ok-soft: #e5f3eb;
+  --sand: #f3ead7;
+  --sand-ink: #7a5a22;
+  --demo: #f7f5f1;
+}
+
+@theme inline {
+  --font-sans: var(--font-manrope);
+  --font-mono: var(--font-plex-mono);
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-manrope), "Segoe UI", sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
